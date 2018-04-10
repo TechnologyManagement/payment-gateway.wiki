@@ -5,6 +5,6 @@ are taken within Dynamics NAV. These payments can then be automatically matched
 up with and applied in Dynamics NAV against the Posted Invoice(s) that were
 generated from the Sales Order.
 
--   [Setup Payment Gateway](Setup.md)
+-   [Setup Payment Gateway](Setup)
 
--   [Using Payment Gateway](Using-Payment-Gateway.md)
+-   [Using Payment Gateway](Using-Payment-Gateway)
